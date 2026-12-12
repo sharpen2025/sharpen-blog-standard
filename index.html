@@ -188,8 +188,18 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
   .cover{padding:18mm 10mm 16mm;margin:0}
   .cover .wrap{padding:0}
   .letter{margin-top:8mm}
-  section{padding:9mm 0 0;break-inside:auto}
-  h2{break-after:avoid}
+  section{padding:0;break-inside:auto}
+  .wrap > section{break-before:page}
+  .num,h2,.lead,section h3{break-after:avoid}
+  .why .grid,.principles,.trust .grid,.ab,.compare,.promise{grid-template-columns:1fr 1fr}
+  .why .grid .card:last-child{grid-column:1 / -1}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .before-after{grid-template-columns:repeat(3,1fr)}
+  .ba{grid-template-columns:1fr}
+  .rec{grid-template-columns:repeat(3,1fr)}
+  .read-wrap{display:grid;grid-template-columns:300px 1fr;gap:16px;align-items:start}
+  .read-wrap .read-list{margin-top:20px}
+  .cover h1{font-size:40px}
   .card,.step,.stat,.ti,.ba,.rec div,.promise div,.sample,.exclude,.conclude,.phone,.explain,.good,.bad,.chart .row{break-inside:avoid}
   .closing{margin-top:10mm;padding:12mm 10mm;break-before:page}
   footer{padding:0 10mm 8mm}
